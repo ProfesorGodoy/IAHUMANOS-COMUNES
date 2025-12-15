@@ -168,6 +168,264 @@ Los datos son el alimento de la Inteligencia Artificial: gracias a ellos puede a
 
 Algoritmos explicados sin fórmulas
 
+Capítulo 4: Los algoritmos, las instrucciones de la IA
+Introducción simple
+
+Para que la Inteligencia Artificial pueda hacer cosas, necesita instrucciones.
+Esas instrucciones se llaman algoritmos.
+Un algoritmo es como una receta de cocina: le dice paso a paso qué tiene que hacer.
+
+¿Qué es un algoritmo?
+
+Un algoritmo es un conjunto de pasos ordenados para resolver un problema.
+Por ejemplo, un algoritmo para lavarse los dientes sería:
+
+Agarrar el cepillo
+
+Poner pasta
+
+Cepillar
+
+Enjuagar
+
+La IA usa algoritmos para saber qué hacer con los datos.
+
+Algoritmos en la vida diaria
+
+Usamos algoritmos todo el tiempo, aunque no lo sepamos.
+Por ejemplo:
+
+Cuando Google busca una respuesta
+
+Cuando un semáforo decide cuándo cambiar de color
+
+Cuando un videojuego decide cómo se mueve un personaje
+
+En todos esos casos, hay reglas que dicen qué hacer primero y qué hacer después.
+
+Cómo usan los algoritmos los datos
+
+La IA recibe datos y los algoritmos le dicen cómo usarlos.
+Por ejemplo:
+
+Si ve muchas fotos parecidas, aprende a reconocerlas
+
+Si una respuesta gusta mucho, la repite más veces
+
+El algoritmo ayuda a la IA a tomar decisiones.
+
+La IA no decide sola
+
+Es importante recordar que las personas crean los algoritmos.
+La IA no inventa las reglas, solo las sigue.
+
+Resumen final
+
+Los algoritmos son como el manual de instrucciones de la IA: le dicen qué hacer con los datos para poder aprender y ayudar a las personas.
+
+
+Capítulo 5: ¿Cómo aprende la Inteligencia Artificial?
+Un ejemplo con Meta IA en WhatsApp
+Introducción simple
+
+Seguramente usás WhatsApp todos los días. Para mandar mensajes, buscar contactos o leer lo que te mandan.
+En la parte de arriba de la pantalla hay una lupa que dice “Preguntar a Meta IA o Buscar”.
+Esa opción usa Inteligencia Artificial para ayudarte a encontrar información o responder preguntas, como si fuera un ayudante.
+
+¿Qué es Meta IA?
+
+Meta IA es una Inteligencia Artificial creada por la empresa Meta (la misma de WhatsApp).
+No es una persona, pero puede responder preguntas, explicar cosas y hasta crear imágenes, porque aprendió usando muchísima información.
+
+Cuando escribís algo en la lupa, Meta IA lee tu pregunta y busca la mejor respuesta posible.
+
+¿Cómo “aprende” Meta IA?
+
+Meta IA aprende gracias a los datos.
+Los datos son información como:
+
+Textos
+
+Imágenes
+
+Palabras
+
+Ejemplos
+
+Millones de personas escriben preguntas parecidas, y la IA aprende qué responder en cada caso.
+No aprende como un chico en la escuela, sino comparando patrones.
+
+Por ejemplo:
+Si muchas personas preguntan “¿Qué tiempo hace hoy?”, la IA aprende que tiene que buscar el clima y responder rápido.
+
+¿Qué pasa cuando escribís en la lupa?
+
+Cuando escribís una pregunta:
+
+Meta IA lee el texto
+
+Busca información parecida a lo que escribiste
+
+Sigue reglas que hicieron personas
+
+Te muestra una respuesta
+
+Todo pasa en segundos.
+
+Ejemplo sencillo
+
+Si escribís:
+
+“¿Qué es una computadora?”
+
+Meta IA no “piensa”, sino que busca textos parecidos a esa pregunta y arma una respuesta clara usando lo que aprendió.
+
+Crear imágenes con Meta IA
+
+Meta IA también puede crear imágenes.
+Cuando le pedís una imagen, la IA:
+
+Lee tu pedido
+
+Lo compara con millones de imágenes que ya vio
+
+Crea una imagen nueva combinando lo aprendido
+
+Ejercicio práctico: crear una imagen de una computadora
+
+Paso 1
+Entrá a WhatsApp y tocá la lupa que dice “Preguntar a Meta IA o Buscar”.
+
+Paso 2
+Escribí exactamente este texto:
+
+“Creá una imagen de una computadora de escritorio moderna, con pantalla, teclado y mouse, apoyada sobre un escritorio, en un estilo simple y colorido.”
+
+Paso 3
+Observá la imagen que crea la IA.
+
+Para pensar
+
+Respondé:
+
+¿La imagen se parece a una computadora real?
+
+¿Qué pasaría si agregás más detalles al texto?
+
+¿La IA hizo exactamente lo que pediste o algo parecido?
+
+Lo que la IA no hace
+
+Aunque parezca muy inteligente:
+
+No entiende como una persona
+
+No tiene emociones
+
+No decide sola
+
+Solo sigue reglas y usa datos.
+
+Resumen final
+
+La Inteligencia Artificial aprende usando muchísima información y siguiendo reglas hechas por personas.
+Meta IA en WhatsApp es un ejemplo claro: responde, busca y crea, pero siempre necesita que los humanos le digan qué hacer y cómo.
+
+
+Capítulo 6: ChatGPT Free
+Qué es, dónde entrar y cómo empezar sin marearse
+
+Para usar ChatGPT Free, tenés que entrar a esta página:
+
+👉 https://chat.openai.com
+
+Esa es la página oficial.
+
+¿Qué vas a ver al entrar?
+
+Cuando entrás, pueden pasar dos cosas:
+
+Opción 1: Te deja escribir sin iniciar sesión
+
+Ves una caja para escribir
+
+Podés hacer preguntas directamente
+
+Ideal para probar
+
+Puede tener límites
+
+Opción 2: Te pide iniciar sesión
+
+Aparece un botón que dice “Iniciar sesión” o “Registrarse”
+
+No es obligatorio para mirar, pero sí para usar mejor
+
+¿Cómo crear una cuenta (simple)?
+
+Si te pide iniciar sesión:
+
+Tocá Registrarse
+
+Poné un correo electrónico
+
+Creá una contraseña
+
+Confirmá el correo
+
+Listo. No pide nada raro.
+
+¿Qué pasa si no quiero registrarme?
+
+Podés usarlo un rato sin cuenta
+
+Si se corta o te vuelve a pedir entrar, es normal
+
+No hiciste nada mal
+
+¿Es gratis?
+
+Sí.
+ChatGPT Free es gratuito.
+Existen versiones pagas, pero no son necesarias para empezar.
+
+Cómo usarlo una vez dentro
+
+En la parte de abajo hay un cuadro para escribir.
+Ahí podés poner, por ejemplo:
+
+“Explícame qué es la inteligencia artificial como si tuviera 10 años”
+
+Apretás Enter y ChatGPT responde.
+
+Resumen final
+
+Para usar ChatGPT Free:
+
+Entrás a 👉 https://chat.openai.com
+
+Podés probar sin cuenta
+
+Con cuenta funciona mejor
+
+Es gratis y fácil de usar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ¿Qué es el aprendizaje automático (Machine Learning)?
 
 IA generativa: textos, imágenes, audio y video
